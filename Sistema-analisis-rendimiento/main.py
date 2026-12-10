@@ -1,5 +1,18 @@
+import reportes                   
 import archivos
 from logica import cargarEstudiantes, cargarCursos, cargarNotas, relacionarDatos
+from logica import (cargarEstudiantes, cargarCursos, cargarNotas, relacionarDatos, calcular_estadisticas_por_curso) #reporte1
+from logica import (cargarEstudiantes, cargarCursos, cargarNotas, 
+                    relacionarDatos, calcular_estadisticas_por_curso,
+                    calcular_rendimiento_por_estudiante) #reporte2
+from logica import (cargarEstudiantes, cargarCursos, cargarNotas, 
+                    relacionarDatos, calcular_estadisticas_por_curso,
+                    calcular_rendimiento_por_estudiante, calcular_top10_cursos) #reporte3
+from logica import (cargarEstudiantes, cargarCursos, cargarNotas, 
+                    relacionarDatos, calcular_estadisticas_por_curso,
+                    calcular_rendimiento_por_estudiante, calcular_top10_cursos,
+                    calcular_reprobacion_por_curso) #reporte4
+
 
 # Variables globales para guardar los datos cargados
 estudiantes = []
@@ -47,6 +60,36 @@ def main():
                 notas = cargarNotas(datos)
                 print(f"Se cargaron {len(notas)} notas.")
                 dict_estudiantes, dict_cursos, notas_por_curso, notas_por_estudiante = relacionarDatos(estudiantes, cursos, notas)
+
+            case "4":
+                if len(notas) == 0 or len(cursos) == 0:
+                    print("Primero debes cargar los archivos de notas y cursos.")
+                else:
+                    # 1. Calculamos las estadísticas
+                    datos = calcular_estadisticas_por_curso(notas_por_curso, dict_cursos)
+                    # 2. Generamos el HTML
+                    reportes.generar_reporte_estadisticas(datos)
+
+            case "5":
+                if len(notas) == 0 or len(estudiantes) == 0 or len(cursos) == 0:
+                    print("Primero debes cargar los archivos de estudiantes, cursos y notas.")
+                else:
+                    datos = calcular_rendimiento_por_estudiante(notas_por_estudiante, dict_estudiantes, dict_cursos)
+                    reportes.generar_reporte_estudiantes(datos)
+
+            case "6":
+                if len(notas) == 0 or len(cursos) == 0:
+                    print("Primero debes cargar los archivos de notas y cursos.")
+                else:
+                    datos = calcular_top10_cursos(notas_por_curso, dict_cursos)
+                    reportes.generar_reporte_top10(datos)
+
+            case "7":
+                if len(notas) == 0 or len(cursos) == 0:
+                    print("Primero debes cargar los archivos de notas y cursos.")
+                else:
+                    datos = calcular_reprobacion_por_curso(notas_por_curso, dict_cursos)
+                    reportes.generar_reporte_reprobacion(datos)
 
             case "8":
                 print("Ha salido del programa.")
