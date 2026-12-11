@@ -196,6 +196,10 @@ def calcular_top10_cursos(notas_por_curso, dict_cursos):
     #Usamos un diccionario: codigo_curso -> conjunto (set) de carnets
     #Un set no permite duplicados, así que si un carnet se repite, no se suma dos veces.
     estudiantes_por_curso = {}
+
+    #Agrega todos los cursos del pensum, inclusive si no tienen notas, para que aparezcan con 0 estudiantes
+    for codigo_curso in dict_cursos:
+        estudiantes_por_curso[codigo_curso] = set()
     
     for codigo_curso, lista_notas_obj in notas_por_curso.items():
         if codigo_curso not in estudiantes_por_curso:
