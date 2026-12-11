@@ -37,7 +37,7 @@ def main():
         print("6. Generar Reporte: Top 10 cursos con mayor cantidad de estudiantes")
         print("7. Generar Reporte: Cursos con Mayor Reprobación")
         print("8. Salir")
-        print("9. [Prueba] Mostrar datos cargados")
+        print("9. Mostrar datos cargados de cada archivo")
 
         entrada = input(">> ")
 
