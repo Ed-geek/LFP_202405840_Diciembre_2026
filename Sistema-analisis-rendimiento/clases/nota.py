@@ -1,5 +1,5 @@
 class Nota:
-    def __init__(self, codigo_curso: str, carnet: str, nota: float, ciclo: str, anio: int):
+    def __init__(self, codigo_curso: str, carnet: str, nota: float, ciclo: str = "", anio: int = 0):
         self.codigo_curso = codigo_curso
         self.carnet = carnet
         self.nota = nota
@@ -7,4 +7,4 @@ class Nota:
         self.anio = anio
 
     def imprimirDatos(self):
-        print(f"Nota: Curso: {self.codigo_curso}, Carnet: {self.carnet}, Nota: {self.nota}, Ciclo: {self.ciclo}, Año: {self.anio}")
+        print(f"Nota: Curso {self.codigo_curso}, Carnet {self.carnet}, Nota {self.nota}")

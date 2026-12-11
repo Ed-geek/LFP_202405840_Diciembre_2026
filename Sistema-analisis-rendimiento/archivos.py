@@ -19,8 +19,8 @@ class ErrorFormatoArchivo(Exception):
             campos_esperados = 4
             tipos = [str, str, int, int]     # codigo, nombre, creditos, semestre
         elif tipo == "notas":
-            campos_esperados = 5
-            tipos = [str, str, float, str, int]  # codigo curso, carnet, nota, ciclo, anio
+            campos_esperados = 3
+            tipos = [str, str, float]  # carnet, codigo_curso, nota
         else:
             print(f"❌ Tipo de archivo desconocido: {tipo}")
             return datos

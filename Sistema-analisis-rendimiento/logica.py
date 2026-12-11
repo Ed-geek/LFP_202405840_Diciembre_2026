@@ -21,11 +21,10 @@ def cargarCursos(datos):
     return cursos
 
 def cargarNotas(datos):
-    """Convierte una lista de listas en una lista de objetos Nota."""
     notas = []
     for fila in datos:
-        codigo_curso, carnet, nota, ciclo, anio = fila
-        notas.append(Nota(codigo_curso, carnet, nota, ciclo, anio))
+        carnet, codigo_curso, nota = fila
+        notas.append(Nota(codigo_curso, carnet, nota))
     return notas
 
 def relacionarDatos(estudiantes, cursos, notas):
