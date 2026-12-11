@@ -23,8 +23,8 @@ def cargarCursos(datos):
 def cargarNotas(datos):
     notas = []
     for fila in datos:
-        carnet, codigo_curso, nota = fila
-        notas.append(Nota(codigo_curso, carnet, nota))
+        carnet, codigo_curso, nota, ciclo, anio = fila
+        notas.append(Nota(carnet, codigo_curso, nota, ciclo, anio))
     return notas
 
 def relacionarDatos(estudiantes, cursos, notas):

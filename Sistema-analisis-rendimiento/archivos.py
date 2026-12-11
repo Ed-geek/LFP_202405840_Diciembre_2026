@@ -18,8 +18,8 @@ def leerArchivo(nombreArchivo, tipo):
         campos_esperados = 4
         tipos = [str, str, int, int]     # codigo, nombre, creditos, semestre
     elif tipo == "notas":
-        campos_esperados = 3
-        tipos = [str, str, float]  # carnet, codigo_curso, nota
+        campos_esperados = 5
+        tipos = [str, str, float, str, int]  # carnet, codigo_curso, nota, ciclo, anio
     else:
         print(f"Tipo de archivo desconocido: {tipo}")
         return datos
