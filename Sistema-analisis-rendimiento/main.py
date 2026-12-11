@@ -1,4 +1,4 @@
-import reportes                   
+from reportes import reportes
 import archivos
 from logica import cargarEstudiantes, cargarCursos, cargarNotas, relacionarDatos
 from logica import (cargarEstudiantes, cargarCursos, cargarNotas, relacionarDatos, calcular_estadisticas_por_curso) #reporte1
@@ -43,20 +43,31 @@ def main():
 
         match entrada:
             case "1":
-                datos = archivos.leerArchivo("estudiantes.lfp", "estudiantes")
+                nombre_archivo = input("Ingresa el nombre del archivo de estudiantes (Enter para 'estudiantes.lfp'): ")
+                if nombre_archivo == "":
+                    nombre_archivo = "estudiantes.lfp"
+                
+                datos = archivos.leerArchivo(nombre_archivo, "estudiantes")
                 estudiantes = cargarEstudiantes(datos)
                 print(f"Se cargaron {len(estudiantes)} estudiantes.")
-                # Relacionamos de nuevo por si ya había otros datos
                 dict_estudiantes, dict_cursos, notas_por_curso, notas_por_estudiante = relacionarDatos(estudiantes, cursos, notas)
 
             case "2":
-                datos = archivos.leerArchivo("cursos.lfp", "cursos")
+                nombre_archivo = input("Ingresa el nombre del archivo de cursos (Enter para 'cursos.lfp'): ")
+                if nombre_archivo == "":
+                    nombre_archivo = "cursos.lfp"
+                
+                datos = archivos.leerArchivo(nombre_archivo, "cursos")
                 cursos = cargarCursos(datos)
                 print(f"Se cargaron {len(cursos)} cursos.")
                 dict_estudiantes, dict_cursos, notas_por_curso, notas_por_estudiante = relacionarDatos(estudiantes, cursos, notas)
 
             case "3":
-                datos = archivos.leerArchivo("notas.lfp", "notas")
+                nombre_archivo = input("Ingresa el nombre del archivo de notas (Enter para 'notas.lfp'): ")
+                if nombre_archivo == "":
+                    nombre_archivo = "notas.lfp"
+                
+                datos = archivos.leerArchivo(nombre_archivo, "notas")
                 notas = cargarNotas(datos)
                 print(f"Se cargaron {len(notas)} notas.")
                 dict_estudiantes, dict_cursos, notas_por_curso, notas_por_estudiante = relacionarDatos(estudiantes, cursos, notas)
