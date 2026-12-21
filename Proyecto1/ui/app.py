@@ -231,7 +231,7 @@ class AppLSON:
             forma = doc.get("Forma-Nodo", "Circulo") if doc else "Circulo"
 
             dot = construir_dot(arboles, titulo, cf, cfu, forma)
-            ruta_arbol = SALIDAS_DIR / f"arbol_{CARNET}.png"
+            ruta_arbol = SALIDAS_DIR / f"RESULTADOS_{CARNET}_arboles.png"
             ok, err = renderizar(dot, ruta_arbol)
             if not ok:
                 messagebox.showwarning("Graphviz", err)

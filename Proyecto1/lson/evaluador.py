@@ -4,11 +4,12 @@ from .tokens import OPERACIONES_BINARIAS, OPERACIONES_VALIDAS
 
 
 # Clases de error
-class ErrorEstructuraOperacion:
+class ErrorEstructuraOperacion(Exception):
     """Error de estructura a nivel de operación (falta un campo, tipo incorrecto)."""
     categoria = "ESTRUCTURA"
 
     def __init__(self, descripcion, fila=0, columna=0, operacion=""):
+        super().__init__(descripcion)
         self.descripcion = descripcion
         self.fila = fila
         self.columna = columna
@@ -18,11 +19,12 @@ class ErrorEstructuraOperacion:
         return f"ErrorEstructuraOperacion({self.descripcion!r}, op={self.operacion!r})"
 
 
-class ErrorMatematico:
+class ErrorMatematico(Exception):
     """Error de dominio matemático durante la evaluación."""
     categoria = "MATEMATICO"
 
     def __init__(self, descripcion, fila=0, columna=0, operacion=""):
+        super().__init__(descripcion)
         self.descripcion = descripcion
         self.fila = fila
         self.columna = columna
@@ -30,7 +32,6 @@ class ErrorMatematico:
 
     def __repr__(self):
         return f"ErrorMatematico({self.descripcion!r}, op={self.operacion!r})"
-
 
 
 # Resultado de cada operación de primer nivel

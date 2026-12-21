@@ -1,0 +1,30 @@
+{
+  "carnet": "202306420",
+  "total_errores": 3,
+  "errores": [
+    {
+      "numero": 1,
+      "categoria": "LEXICO",
+      "lexema": "\"Este texto no cierra;",
+      "descripcion": "Texto sin comilla de cierre",
+      "fila": 9,
+      "columna": 12
+    },
+    {
+      "numero": 2,
+      "categoria": "ESTRUCTURA",
+      "lexema": ":",
+      "descripcion": "Se esperaba ';' o '}' después del par",
+      "fila": 10,
+      "columna": 21
+    },
+    {
+      "numero": 3,
+      "categoria": "ESTRUCTURA",
+      "lexema": ":",
+      "descripcion": "Se esperaba '}' para cerrar el objeto raíz",
+      "fila": 10,
+      "columna": 21
+    }
+  ]
+}
