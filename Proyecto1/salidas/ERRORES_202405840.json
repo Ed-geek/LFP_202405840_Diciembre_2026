@@ -1,0 +1,14 @@
+{
+  "carnet": "202405840",
+  "total_errores": 1,
+  "errores": [
+    {
+      "numero": 1,
+      "categoria": "MATEMATICO",
+      "lexema": "RAIZ",
+      "descripcion": "Raíz de índice par de un número negativo no es real",
+      "fila": 4,
+      "columna": 20
+    }
+  ]
+}

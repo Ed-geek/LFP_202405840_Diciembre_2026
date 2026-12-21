@@ -19,8 +19,8 @@ from lson.reportes import (
 )
 
 # ---------- Configuración del estudiante ----------
-CARNET = "202306420"
-NOMBRE = "Tu Nombre Completo"   # ← cámbialo antes de entregar
+CARNET = "202405840"
+NOMBRE = "Angel Balcárcel"   
 CURSO = "Lenguajes Formales y de Programación"
 
 # Rutas base (funciona sin importar desde dónde se ejecute)
