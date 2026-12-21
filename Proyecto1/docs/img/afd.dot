@@ -1,0 +1,33 @@
+digraph AFD {
+    rankdir=LR;
+    node [shape=circle, style=filled, fillcolor=lightblue, fontsize=12];
+    edge [fontsize=10];
+
+    INICIO  [shape=doublecircle, fillcolor=lightgreen];
+    ACEPTA  [shape=doublecircle, fillcolor=lightgreen];
+    ERROR   [shape=octagon, fillcolor=pink];
+
+    INICIO -> ACEPTA   [label="'}' ']' ':' ';' ','"];
+    INICIO -> EN_TEXTO [label="\"\""];
+    INICIO -> EN_NEG   [label="'-'"];
+    INICIO -> EN_NUM   [label="dígito"];
+    INICIO -> EN_ID    [label="letra o '_'"];
+    INICIO -> ERROR    [label="otro"];
+
+    EN_TEXTO -> ACEPTA   [label="\"\""];
+    EN_TEXTO -> ERROR    [label="\\n / EOF"];
+    EN_TEXTO -> EN_TEXTO [label="otro"];
+
+    EN_NEG -> EN_NUM [label="dígito"];
+    EN_NEG -> ERROR  [label="otro"];
+
+    EN_NUM -> EN_NUM  [label="dígito"];
+    EN_NUM -> EN_DEC  [label="'.'"];
+    EN_NUM -> ACEPTA  [label="otro"];
+
+    EN_DEC -> ACEPTA [label="dígito"];
+    EN_DEC -> ERROR  [label="otro"];
+
+    EN_ID -> EN_ID   [label="letra/dígito/'_'"];
+    EN_ID -> ACEPTA  [label="otro"];
+}

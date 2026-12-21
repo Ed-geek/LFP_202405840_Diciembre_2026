@@ -1,14 +1,54 @@
 {
   "carnet": "202405840",
-  "total_errores": 1,
+  "total_errores": 6,
   "errores": [
     {
       "numero": 1,
       "categoria": "MATEMATICO",
-      "lexema": "RAIZ",
-      "descripcion": "Raíz de índice par de un número negativo no es real",
+      "lexema": "DIVISION",
+      "descripcion": "División entre cero",
       "fila": 4,
       "columna": 20
+    },
+    {
+      "numero": 2,
+      "categoria": "MATEMATICO",
+      "lexema": "RAIZ",
+      "descripcion": "Raíz de índice par de un número negativo no es real",
+      "fila": 9,
+      "columna": 20
+    },
+    {
+      "numero": 3,
+      "categoria": "MATEMATICO",
+      "lexema": "INVERSO",
+      "descripcion": "INVERSO de cero",
+      "fila": 14,
+      "columna": 20
+    },
+    {
+      "numero": 4,
+      "categoria": "MATEMATICO",
+      "lexema": "TANGENTE",
+      "descripcion": "TANGENTE indefinida en ángulo 90 + 180k",
+      "fila": 18,
+      "columna": 20
+    },
+    {
+      "numero": 5,
+      "categoria": "MATEMATICO",
+      "lexema": "MOD",
+      "descripcion": "MOD con divisor cero",
+      "fila": 22,
+      "columna": 20
+    },
+    {
+      "numero": 6,
+      "categoria": "LEXICO",
+      "lexema": "@",
+      "descripcion": "Carácter no reconocido: '@'",
+      "fila": 28,
+      "columna": 18
     }
   ]
 }
