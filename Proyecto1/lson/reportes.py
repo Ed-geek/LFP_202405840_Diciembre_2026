@@ -1,9 +1,5 @@
 """
 Generación de reportes HTML y JSON de errores.
-
-- RESULTADOS_<CARNET>.html: tablas de lexemas, errores y operaciones.
-- ERRORES_<CARNET>.json:    errores en JSON válido.
-
 Nota: aquí SÍ usamos el módulo json, pero solo para ESCRIBIR.
 Nunca lo usamos para leer archivos LSON.
 """

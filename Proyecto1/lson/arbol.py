@@ -1,5 +1,5 @@
 """
-Construcción y renderizado de árboles de operaciones con Graphviz.
+Construcción y renderizado de árboles de operaciones
 
 Cada árbol es un dict:
   {"tipo": "operacion", "nombre": "SUMA", "resultado": 9.82, "hijos": [...]}

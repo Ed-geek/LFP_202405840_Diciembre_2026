@@ -1,14 +1,3 @@
-"""
-Recorre el documento producido por el parser y:
-  1. Valida que 'Operaciones' exista y sea lista.
-  2. Para cada operación: valida operandos y evalúa recursivamente.
-  3. Detecta errores matemáticos (división entre cero, raíz par de negativo,
-     tangente indefinida, etc.).
-  4. Construye el árbol de cada operación con resultados en cada nodo.
-
-La evaluación es recursiva porque el anidamiento es recursivo.
-"""
-
 import math
 
 from .tokens import OPERACIONES_BINARIAS, OPERACIONES_VALIDAS
