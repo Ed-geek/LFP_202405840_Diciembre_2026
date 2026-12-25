@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+__pycache__/
+*.pyc
+.venv/
+*.png
+*.dot
+ERRORES_*.json
+EOF
