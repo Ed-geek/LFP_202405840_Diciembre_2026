@@ -88,7 +88,7 @@ class App(tk.Tk):
         # --- Tokens ---
         self.tab_tokens = ttk.Frame(self.nb)
         self.nb.add(self.tab_tokens, text="Tokens")
-        cols_t = ("tipo", "lexema", "fila", "columna")
+        cols_t = ("token", "lexema", "fila", "columna")
         self.trv_tokens = ttk.Treeview(self.tab_tokens, columns=cols_t, show="headings")
         for c, w in zip(cols_t, (120, 220, 60, 80)):
             self.trv_tokens.heading(c, text=c.capitalize())

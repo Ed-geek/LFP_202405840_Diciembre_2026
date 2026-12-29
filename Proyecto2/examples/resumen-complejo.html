@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Resumen general</title>
+<style>
+  body { font-family: sans-serif; margin: 2em; }
+  h1, h2 { color: #333; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 2em; }
+  th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; }
+  th { background: #eee; }
+  .stat { display: inline-block; background: #eef;
+           padding: 10px 20px; margin: 0 10px 10px 0; border-radius: 6px; }
+  .stat b { font-size: 1.4em; }
+</style>
+</head>
+<body>
+<h1>Resumen general</h1>
+
+<div class="stat">Organizaciones<br><b>3</b></div>
+<div class="stat">Agentes<br><b>7</b></div>
+<div class="stat">Tareas<br><b>1</b></div>
+<div class="stat">Comunicaciones<br><b>8</b></div>
+<div class="stat">Supervisiones<br><b>5</b></div>
+
+<h2>Agentes por organización</h2>
+<table>
+<thead><tr><th>ID</th><th>Nombre</th><th># Agentes</th></tr></thead>
+<tbody><tr><td>org_investigacion</td><td>Equipo de investigación</td><td>3</td></tr><tr><td>org_apoyo</td><td>Equipo de apoyo</td><td>2</td></tr><tr><td>org_revision</td><td>Equipo de revisión</td><td>2</td></tr></tbody>
+</table>
+
+<h2>Tareas por agente</h2>
+<table>
+<thead><tr><th>ID</th><th>Nombre</th><th># Tareas</th></tr></thead>
+<tbody><tr><td>coordinador</td><td>Coordinador general</td><td>1</td></tr><tr><td>planificador</td><td>Planificador</td><td>0</td></tr><tr><td>analista</td><td>Analista</td><td>0</td></tr><tr><td>redactor</td><td>Redactor</td><td>0</td></tr><tr><td>mediador</td><td>Mediador</td><td>0</td></tr><tr><td>auditor</td><td>Auditor</td><td>0</td></tr><tr><td>observador</td><td>Observador</td><td>0</td></tr></tbody>
+</table>
+
+<h2>Agentes sin tareas</h2>
+<ul><li>planificador — Planificador</li><li>analista — Analista</li><li>redactor — Redactor</li><li>mediador — Mediador</li><li>auditor — Auditor</li><li>observador — Observador</li></ul>
+</body>
+</html>

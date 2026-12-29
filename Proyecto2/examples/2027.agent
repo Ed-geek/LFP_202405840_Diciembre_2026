@@ -1,0 +1,30 @@
+ORGANIZACION org_apoyo {
+  nombre: "Centro de apoyo académico";
+}
+
+AGENTE coordinador {
+  nombre: "Coordinador";
+  rol: "Organizar solicitudes";
+  objetivo: "Asignar cada solicitud al agente adecuado";
+  organizacion: org_apoyo;
+}
+
+AGENTE investigador {
+  nombre: "Investigador";
+  rol: "Buscar fuentes";
+  objetivo: "Reunir información verificable";
+  organizacion: org_apoyo;
+}
+
+SUPERVISA coordinador -> investigador;
+COMUNICA investigador -> coordinador;
+
+TAREA asignar_solicitudes {
+  descripcion: "Clasificar las solicitudes recibidas";
+  asignada_a: coordinador;
+}
+
+TAREA reunir_fuentes {
+  descripcion: "Buscar fuentes para una consulta";
+  asignada_a: investigador;
+}

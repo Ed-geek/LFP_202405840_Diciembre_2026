@@ -70,6 +70,10 @@ class Parser:
 
     # CAMPO GENÉRICO:  IDENT COLON <tipo_valor> SEMICOLON
     def _campo(self, nombre_esperado, tipo_valor):
+
+        # nombre_esperado puede ser un str o una tupla de alias
+        aceptados = (nombre_esperado,) if isinstance(nombre_esperado, str) else tuple(nombre_esperado)
+
         # 1) nombre del campo
         t = self._tok()
         if t.tipo != "IDENT":
