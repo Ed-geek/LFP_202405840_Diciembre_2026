@@ -1,0 +1,12 @@
+ORGANIZACION org_x {
+  nombre: "Prueba";
+}
+
+AGENTE a1 {
+  nombre: "A";
+  rol: "R";
+  objetivo: "O";
+  organizacion: org_x;
+}
+
+SUPERVISA a1 @ a1;

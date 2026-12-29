@@ -1,0 +1,42 @@
+ORGANIZACION org_ventas {
+  nombre: "Ventas";
+}
+
+ORGANIZACION org_soporte {
+  nombre: "Soporte";
+}
+
+AGENTE vendedor {
+  nombre: "Vendedor";
+  rol: "Vender";
+  objetivo: "Cerrar tratos";
+  organizacion: org_ventas;
+}
+
+AGENTE soportista {
+  nombre: "Soportista";
+  rol: "Atender tickets";
+  objetivo: "Resolver problemas";
+  organizacion: org_soporte;
+}
+
+AGENTE gerente {
+  nombre: "Gerente";
+  rol: "Supervisar";
+  objetivo: "Coordinar equipos";
+  organizacion: org_ventas;
+}
+
+SUPERVISA gerente -> vendedor;
+COMUNICA vendedor -> soportista;
+COMUNICA soportista -> vendedor;
+
+TAREA vender_curso {
+  descripción: "Ofrecer curso de Python";
+  asignada_a: vendedor;
+}
+
+TAREA ticket_urgente {
+  descripción: "Atender ticket prioritario";
+  asignada_a: soportista;
+}

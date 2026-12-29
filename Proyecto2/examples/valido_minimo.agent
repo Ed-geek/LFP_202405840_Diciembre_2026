@@ -1,0 +1,10 @@
+ORGANIZACION org_solo {
+  nombre: "Organización mínima";
+}
+
+AGENTE unico {
+  nombre: "Único";
+  rol: "Hacer todo";
+  objetivo: "Existir";
+  organizacion: org_solo;
+}

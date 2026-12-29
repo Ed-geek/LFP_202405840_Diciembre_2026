@@ -1,0 +1,19 @@
+ORGANIZACION org_ops {
+  nombre: "Operaciones";
+}
+
+AGENTE a1 {
+  nombre: "Uno";
+  rol: "Ejecutar";
+  objetivo: "Cumplir";
+  organizacion: org_ops;
+}
+
+AGENTE a2 {
+  nombre: "Dos";
+  rol: "Apoyar";
+  objetivo: "Ayudar";
+  organizacion: org_ops;
+}
+
+SUPERVISA a1 -> a2;
